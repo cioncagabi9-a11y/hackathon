@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Baza de date locală (SQLite)
+gim_app/gim.db
+
+# Variabile de mediu și chei: niciodată în repo
+.env*
+
+# Editor / sistem
+.idea/
+.vscode/
+.DS_Store
+
+# Vercel
+.vercel
